@@ -1,0 +1,231 @@
+# Security Scanner Configuration
+
+# API Keys (Optional - tool works without them but with limited passive capabilities)
+api_keys:
+  virustotal: ""
+  securitytrails: ""
+  shodan: ""
+  censys_id: ""
+  censys_secret: ""
+  
+# Scanner Settings
+scanner:
+  # Thread/Worker Settings
+  max_workers: 50
+  dns_timeout: 5
+  http_timeout: 10
+  
+  # Rate Limiting (requests per second)
+  rate_limit:
+    passive: 10
+    active: 100
+    directory: 50
+  
+  # Subdomain Scanner
+  subdomain:
+    wordlist: "wordlists/subdomains-top1000.txt"
+    extensive_wordlist: "wordlists/subdomains-comprehensive.txt"
+    verify_alive: true
+    check_wildcard: true
+    dns_servers:
+      - "8.8.8.8"
+      - "1.1.1.1"
+      - "208.67.222.222"
+  
+  # Directory Scanner
+  directory:
+    wordlist: "wordlists/directories-common.txt"
+    extensive_wordlist: "wordlists/directories-extensive.txt"
+    follow_redirects: false
+    max_depth: 3
+    include_status_codes:
+      - 200
+      - 201
+      - 204
+      - 301
+      - 302
+      - 307
+      - 401
+      - 403
+    exclude_extensions:
+      - ".jpg"
+      - ".jpeg"
+      - ".png"
+      - ".gif"
+      - ".css"
+      - ".js"
+      - ".woff"
+      - ".ttf"
+
+# User Agents for HTTP Requests
+user_agents:
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+  - "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
+
+# Output Settings
+output:
+  save_to_db: true
+  export_formats:
+    - "csv"
+    - "json"
+  output_dir: "outputs"
+  
+  # Report Settings
+  generate_html_report: true
+  include_statistics: true
+  include_visualizations: true
+
+# Logging Settings
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  save_logs: true
+  log_dir: "logs"
+  max_log_size_mb: 50
+  backup_count: 5
+
+# Console UI Settings
+console:
+  use_colors: true
+  show_banner: true
+  show_progress: true
+  show_statistics: true
+  table_style: "rounded"  # rounded, simple, minimal
+
+# Passive Reconnaissance Settings
+passive_recon:
+  enabled: true
+  sources:
+    cert_transparency: true
+    dns_databases: true
+    search_engines: true
+    web_archives: true
+  
+  # Search Engine Settings
+  search_engines:
+    google_dorks: true
+    bing: true
+    duckduckgo: true
+    max_results_per_source: 100
+
+# Port Scanner Settings
+port_scanner:
+  # Scan profiles for different use cases
+  scan_profiles:
+    quick: [21, 22, 23, 25, 53, 80, 110, 143, 443, 3306, 3389, 5432, 8080, 8443]
+    standard: [1, 1024]  # Range notation
+    deep: [1, 65535]     # All ports
+  
+  # Performance settings
+  max_workers: 100
+  timeout: 3
+  connect_timeout: 2
+  
+  # Feature flags
+  service_detection: true
+  banner_grabbing: true
+  udp_scanning: false  # Slower, enable if needed
+  
+  # Rate limiting
+  rate_limit: 1000  # ports per second
+
+# SSL/TLS Scanner Settings
+ssl_scanner:
+  default_port: 443
+  timeout: 10
+  
+  # Certificate checks
+  check_certificate_validity: true
+  check_expiration: true
+  warn_expiry_days: 30
+  
+  # Cipher and protocol checks
+  check_cipher_strength: true
+  check_protocols: true
+  minimum_tls_version: "1.2"
+  
+  # Vulnerability scanning
+  check_vulnerabilities: true
+  vulnerabilities:
+    - heartbleed
+    - poodle
+    - freak
+    - logjam
+    - drown
+  
+  # Extract additional info
+  extract_sans: true  # Subject Alternative Names
+
+# Network Scanner Settings
+network_scanner:
+  # Discovery methods
+  ping_enabled: true
+  arp_enabled: true
+  
+  # Timeouts
+  ping_timeout: 1
+  arp_timeout: 2
+  dns_timeout: 3
+  
+  # Limits
+  max_hosts: 254
+  max_workers: 50
+  
+  # Network interface
+  auto_detect_interface: true
+  default_interface: null  # Auto-detect if null
+
+# Advanced Web Scanner Settings
+web_scanner:
+  # Path generation
+  auto_generate_paths: true
+  generate_from_technology: true
+  
+  # Crawling
+  crawl_enabled: true
+  max_depth: 5
+  max_pages: 1000
+  
+  # Technology detection
+  technology_detection: true
+  fingerprint_frameworks: true
+  
+  # Discovery features
+  find_forms: true
+  find_parameters: true
+  find_comments: true
+  
+  # Response analysis
+  extract_titles: true
+  extract_meta_tags: true
+  detect_waf: true
+  
+  # Smart filtering
+  adaptive_404_detection: true
+  similarity_threshold: 0.95
+
+# Report Settings
+reporting:
+  # Output formats
+  html_enabled: true
+  pdf_enabled: true
+  
+  # HTML report settings
+  html:
+    include_charts: true
+    include_network_diagram: true
+    include_timeline: true
+    theme: "dark"  # dark or light
+  
+  # PDF settings
+  pdf:
+    page_size: "A4"
+    include_toc: true
+  
+  # Report sections
+  sections:
+    executive_summary: true
+    vulnerability_highlights: true
+    detailed_findings: true
+    recommendations: true
+    raw_data: false

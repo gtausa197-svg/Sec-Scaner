@@ -1,0 +1,21 @@
+2025-11-23 01:17:49 - SecurityScanner - INFO - Starting passive reconnaissance for example.com
+2025-11-23 01:17:49 - SecurityScanner - INFO - Querying crt.sh for example.com
+2025-11-23 01:17:49 - SecurityScanner - INFO - Querying HackerTarget for example.com
+2025-11-23 01:17:49 - SecurityScanner - INFO - Searching Bing for subdomains of example.com
+2025-11-23 01:17:49 - SecurityScanner - INFO - Querying Wayback Machine for example.com
+2025-11-23 01:17:49 - SecurityScanner - INFO - ✓ Found 0 subdomains from Bing
+2025-11-23 01:17:50 - SecurityScanner - INFO - ✓ Found 1 subdomains from HackerTarget
+2025-11-23 01:17:51 - SecurityScanner - INFO - Querying RapidDNS for example.com
+2025-11-23 01:17:51 - SecurityScanner - INFO - Searching DuckDuckGo for subdomains of example.com
+2025-11-23 01:17:52 - SecurityScanner - INFO - ✓ Found 2 subdomains from DuckDuckGo
+2025-11-23 01:17:54 - SecurityScanner - INFO - ✓ Search Engines: 2 results
+2025-11-23 01:18:07 - SecurityScanner - INFO - ✓ Found 10 subdomains from crt.sh
+2025-11-23 01:18:07 - SecurityScanner - INFO - Querying Certspotter for example.com
+2025-11-23 01:18:08 - SecurityScanner - INFO - ✓ Found 2 subdomains from Certspotter
+2025-11-23 01:18:08 - SecurityScanner - INFO - ✓ Certificate Transparency: 10 results
+2025-11-23 01:18:22 - SecurityScanner - INFO - ✓ DNS Databases: 1 results
+2025-11-23 01:21:33 - SecurityScanner - INFO - ✓ Found 435 subdomains from Wayback Machine
+2025-11-23 01:21:33 - SecurityScanner - INFO - ✓ Web Archives: 435 results
+2025-11-23 01:21:33 - SecurityScanner - INFO - Total unique subdomains found: 442
+2025-11-23 01:21:33 - SecurityScanner - INFO - Verifying 442 subdomains...
+2025-11-23 01:22:18 - SecurityScanner - INFO - ✓ Verified: 0/442 subdomains are alive

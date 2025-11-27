@@ -1,0 +1,25 @@
+2025-11-23 01:45:20 - SecurityScanner - INFO - Starting passive reconnaissance for janitorai.com
+2025-11-23 01:45:20 - SecurityScanner - INFO - Querying crt.sh for janitorai.com
+2025-11-23 01:45:20 - SecurityScanner - INFO - Querying HackerTarget for janitorai.com
+2025-11-23 01:45:20 - SecurityScanner - INFO - Searching Bing for subdomains of janitorai.com
+2025-11-23 01:45:20 - SecurityScanner - INFO - Querying Wayback Machine for janitorai.com
+2025-11-23 01:45:21 - SecurityScanner - INFO - ✓ Found 0 subdomains from Bing
+2025-11-23 01:45:21 - SecurityScanner - INFO - ✓ Found 12 subdomains from HackerTarget
+2025-11-23 01:45:22 - SecurityScanner - INFO - Querying RapidDNS for janitorai.com
+2025-11-23 01:45:23 - SecurityScanner - INFO - Searching DuckDuckGo for subdomains of janitorai.com
+2025-11-23 01:45:24 - SecurityScanner - INFO - ✓ Found 3 subdomains from DuckDuckGo
+2025-11-23 01:45:26 - SecurityScanner - INFO - ✓ Search Engines: 3 results
+2025-11-23 01:45:38 - SecurityScanner - INFO - ✓ Found 55 subdomains from crt.sh
+2025-11-23 01:45:38 - SecurityScanner - INFO - Querying Certspotter for janitorai.com
+2025-11-23 01:45:40 - SecurityScanner - INFO - ✓ Found 24 subdomains from Certspotter
+2025-11-23 01:45:40 - SecurityScanner - INFO - ✓ Certificate Transparency: 55 results
+2025-11-23 01:45:54 - SecurityScanner - INFO - ✓ DNS Databases: 12 results
+2025-11-23 01:46:06 - SecurityScanner - INFO - ✓ Found 32 subdomains from Wayback Machine
+2025-11-23 01:46:06 - SecurityScanner - INFO - ✓ Web Archives: 32 results
+2025-11-23 01:46:06 - SecurityScanner - INFO - Total unique subdomains found: 55
+2025-11-23 01:46:06 - SecurityScanner - INFO - Starting active subdomain scan for janitorai.com
+2025-11-23 01:46:21 - SecurityScanner - INFO - Loaded 163 entries from wordlist
+2025-11-23 01:46:21 - SecurityScanner - INFO - Testing 163 subdomains...
+2025-11-23 01:46:21 - SecurityScanner - INFO - Using DNS server: 8.8.8.8
+2025-11-23 01:46:21 - SecurityScanner - INFO - Using DNS server: 1.1.1.1
+2025-11-23 01:46:21 - SecurityScanner - INFO - ✓ Found 8 subdomains via active scanning

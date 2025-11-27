@@ -1,0 +1,25 @@
+2025-11-23 01:38:31 - SecurityScanner - INFO - Starting passive reconnaissance for example.com
+2025-11-23 01:38:31 - SecurityScanner - INFO - Querying crt.sh for example.com
+2025-11-23 01:38:31 - SecurityScanner - INFO - Querying HackerTarget for example.com
+2025-11-23 01:38:31 - SecurityScanner - INFO - Searching Bing for subdomains of example.com
+2025-11-23 01:38:31 - SecurityScanner - INFO - Querying Wayback Machine for example.com
+2025-11-23 01:38:31 - SecurityScanner - INFO - ✓ Found 0 subdomains from Bing
+2025-11-23 01:38:32 - SecurityScanner - INFO - ✓ Found 1 subdomains from HackerTarget
+2025-11-23 01:38:33 - SecurityScanner - INFO - Querying RapidDNS for example.com
+2025-11-23 01:38:33 - SecurityScanner - INFO - Searching DuckDuckGo for subdomains of example.com
+2025-11-23 01:38:34 - SecurityScanner - INFO - ✓ Found 2 subdomains from DuckDuckGo
+2025-11-23 01:38:36 - SecurityScanner - INFO - ✓ Search Engines: 2 results
+2025-11-23 01:38:43 - SecurityScanner - ERROR - Error querying crt.sh: 404 Client Error: Not Found for url: https://crt.sh/?q=%25.example.com&output=json
+2025-11-23 01:38:43 - SecurityScanner - INFO - Querying Certspotter for example.com
+2025-11-23 01:38:43 - SecurityScanner - INFO - ✓ Found 2 subdomains from Certspotter
+2025-11-23 01:38:43 - SecurityScanner - INFO - ✓ Certificate Transparency: 2 results
+2025-11-23 01:39:04 - SecurityScanner - INFO - ✓ DNS Databases: 1 results
+2025-11-23 01:41:17 - SecurityScanner - INFO - ✓ Found 435 subdomains from Wayback Machine
+2025-11-23 01:41:17 - SecurityScanner - INFO - ✓ Web Archives: 435 results
+2025-11-23 01:41:17 - SecurityScanner - INFO - Total unique subdomains found: 437
+2025-11-23 01:41:17 - SecurityScanner - INFO - Starting active subdomain scan for example.com
+2025-11-23 01:41:32 - SecurityScanner - INFO - Loaded 163 entries from wordlist
+2025-11-23 01:41:32 - SecurityScanner - INFO - Testing 163 subdomains...
+2025-11-23 01:41:32 - SecurityScanner - INFO - Using DNS server: 8.8.8.8
+2025-11-23 01:41:37 - SecurityScanner - INFO - Using DNS server: 1.1.1.1
+2025-11-23 01:41:38 - SecurityScanner - INFO - ✓ Found 1 subdomains via active scanning
